@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "players": 500,
+  "items": 60,
+  "k": 5,
+  "cold_start_players": 10,
+  "metrics": {
+    "popularity": {
+      "precision_at_k": 0.0884,
+      "recall_at_k": 0.1473,
+      "catalog_coverage": 0.15,
+      "mean_distinct_topics": 2.788
+    },
+    "cosine": {
+      "precision_at_k": 0.154,
+      "recall_at_k": 0.2567,
+      "catalog_coverage": 0.9,
+      "mean_distinct_topics": 1.778
+    }
+  }
+}
